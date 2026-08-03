@@ -10,7 +10,6 @@ Currently I'm looking for my first commercial experience as a Junior Frontend De
 
 ---
 
-## 🧰 Tech Stack
 
 ## 🧰 Tech Stack
 
