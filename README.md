@@ -1,135 +1,125 @@
-# 👋 Hi, I'm Maria Khomynets
+<h1 align="center">Hi 👋, I'm Maria Khomynets</h1>
 
-## 💻 Junior Frontend Developer
+<h3 align="center">Junior Frontend Developer from Ukraine 🇺🇦</h3>
 
-I'm a Junior Frontend Developer who enjoys creating responsive, user-friendly web applications.
-
-I have experience working with JavaScript, TypeScript, React, Next.js, HTML, CSS and REST APIs. I enjoy learning new technologies, improving my development skills and building clean, maintainable code.
-
-Currently I'm looking for my first commercial experience as a Junior Frontend Developer.
-
----
-
-
-## 🧰 Tech Stack
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p align="center">
+Passionate about creating responsive, user-friendly web applications with modern technologies.
+<br>
+Currently looking for my first commercial opportunity.
+</p>
 
 ---
 
-# 🚀 Featured Projects
+## 👩‍💻 About Me
 
-## 🌿 Journey Match
+- 💻 Junior Frontend Developer
+- 🌱 Currently improving my skills in **React, Next.js and TypeScript**
+- 🚀 Passionate about building responsive and accessible web applications
+- 📚 Always learning new technologies and best development practices
+- 🤝 Open to **Junior Frontend Developer** opportunities
+- 📍 Ivano-Frankivsk, Ukraine
 
-Responsive landing page created with HTML, CSS and JavaScript.
+---
 
-**Tech:**
+## 🛠 Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- Vite
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,tailwind,vite,npm,git,github,figma,postman,vscode&perline=8" />
+</p>
 
-🔗 Live Demo:
+---
+
+## 🚀 Featured Projects
+
+### 🌿 Journey Match
+
+Responsive landing page for a mobile game.
+
+**Tech:** HTML • CSS • JavaScript • Vite
+
+🔗 **Live Demo:**  
 https://maria-khomynets.github.io/STPP-390/
 
-🔗 Repository:
+🔗 **Repository:**  
 https://github.com/maria-khomynets/STPP-390
 
 ---
 
-## 📝 NoteHub
+### 📝 NoteHub
 
-Full-featured Notes application.
+Modern notes application with authentication, CRUD operations, search and pagination.
 
-Features:
+**Tech:** React • TypeScript • Next.js • React Query • Axios
 
-- Authentication
-- CRUD operations
-- Search
-- Pagination
-- React Query
-- Responsive UI
-
-**Tech:**
-
-- React
-- TypeScript
-- Next.js
-- React Query
-- Axios
-
-Repository:
-(додаси своє посилання)
+🔗 **Repository:**  
+*Add repository link*
 
 ---
 
-## 🍰 Sweet Workshop
+### 🍰 Sweet Workshop
 
-Responsive landing page built during GoIT training.
+Responsive landing page created as part of the GoIT course.
 
-Tech:
+**Tech:** HTML • CSS • JavaScript
 
-- HTML
-- CSS
-- JavaScript
-- Responsive Design
-
-🔗 Live Demo:
+🔗 **Live Demo:**  
 https://stanislave-droid.github.io/Sweet-Workshop/
 
-🔗 Repository:
+🔗 **Repository:**  
 https://github.com/maria-khomynets/Sweet-Workshop
 
 ---
 
-## ☕ Code & Coffee
+### ☕ Code & Coffee
 
-Team project created during GoIT course.
+Responsive team project developed during the GoIT course.
 
-Tech:
+**Tech:** HTML • CSS • JavaScript
 
-- HTML
-- CSS
-- JavaScript
-
-🔗 Live Demo:
+🔗 **Live Demo:**  
 https://stanislave-droid.github.io/Code-and-Coffee/
 
-🔗 Repository:
+🔗 **Repository:**  
 https://github.com/maria-khomynets/Code-and-Coffee
 
 ---
 
-# 📈 GitHub Stats
+## 📊 GitHub Stats
 
-![Maria's GitHub stats](https://github-readme-stats.vercel.app/api?username=maria-khomynets&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=maria-khomynets&layout=compact)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maria-khomynets&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maria-khomynets&layout=compact&theme=github_dark&hide_border=true" />
+</p>
 
 ---
 
-# 🗣 Languages
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=maria-khomynets&theme=github-dark&hide_border=true"/>
+</p>
+
+---
+
+## 🌍 Languages
 
 - 🇺🇦 Ukrainian — Native
-- 🇬🇧 English — Pre-Intermediate (improving)
-
+- 🇬🇧 English — Pre-Intermediate
 
 ---
 
+## 📫 Connect with Me
 
+<p align="left">
+<a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="48"/>
+</a>
+
+<a href="https://t.me/YOUR_TELEGRAM">
+<img src="https://cdn.simpleicons.org/telegram/26A5E4" width="42"/>
+</a>
+</p>
