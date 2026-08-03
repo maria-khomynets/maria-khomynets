@@ -48,7 +48,7 @@ Responsive landing page created with HTML, CSS and JavaScript.
 - Vite
 
 🔗 Live Demo:
-https://forestspring.site/
+maria-khomynets.github.io/STPP-390/
 
 🔗 Repository:
 https://github.com/maria-khomynets/STPP-390
@@ -92,8 +92,11 @@ Tech:
 - JavaScript
 - Responsive Design
 
-Repository:
-(додаси)
+🔗 Live Demo:
+https://stanislave-droid.github.io/Sweet-Workshop/
+
+🔗 Repository:
+https://github.com/maria-khomynets/Sweet-Workshop
 
 ---
 
@@ -107,8 +110,11 @@ Tech:
 - CSS
 - JavaScript
 
-Repository:
-(додаси)
+🔗 Live Demo:
+https://stanislave-droid.github.io/Code-and-Coffee/
+
+🔗 Repository:
+https://github.com/maria-khomynets/Code-and-Coffee
 
 ---
 
@@ -124,14 +130,8 @@ Repository:
 
 - 🇺🇦 Ukrainian — Native
 - 🇬🇧 English — Pre-Intermediate (improving)
-- 🇵🇱 Polish — Basic
+
 
 ---
 
-# 📫 Contact Me
 
-💼 LinkedIn
-
-📧 Email
-
-💬 Telegram
